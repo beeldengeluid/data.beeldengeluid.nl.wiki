@@ -1,5 +1,7 @@
 Welcome to the opendatalab wiki!
 
+## Criteria voor het maken van de juiste keuze
+
 * up-to-daet zijn
 * snelheid
 * veiligheid? (wat wel wat niet)
