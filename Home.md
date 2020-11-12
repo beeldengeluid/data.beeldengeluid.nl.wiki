@@ -16,13 +16,9 @@ Twee antwoorden:
 1. Een jaar geleden.
 2. In erfgoedland bestaat niet zoiets als te laat
 
-10:20
 Dus laten we ons niet op laten jagen, maar kijken wat
-10:20
 Zinnige stappen richting een mooie oplossing zijn
-10:20
 Waar we ook breder in het lab op kunnen voortbouwen
-10:21
 NOB - Lizzy Jongma - kunnen we ook voor het toetsen van ons werk inzetten. Zal ze alleen maar leuk vinden.
 
 ## Criteria voor het maken van de juiste keuze
