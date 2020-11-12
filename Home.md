@@ -21,4 +21,5 @@ https://github.com/beeldengeluid/beng-lod-server/wiki/Comparing-OAI-PMH-and-Back
 * Resolven LD URIs
 * Snel kunnen zoeken 
 * Publiceren knappe linked data
-![landschap](https://docs.google.com/drawings/d/11WJ3DIM_plGC6oJPMdT7oGdmgD5GvKapKaGSm8vjrYc/edit)
+
+[landschap](https://docs.google.com/drawings/d/11WJ3DIM_plGC6oJPMdT7oGdmgD5GvKapKaGSm8vjrYc/edit)
