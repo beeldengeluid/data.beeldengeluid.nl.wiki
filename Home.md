@@ -7,6 +7,7 @@ Welcome to the opendatalab wiki!
 * veiligheid? (wat wel wat niet)
 * zoeken
 * stabiele uri's
+* data model
 
 https://github.com/beeldengeluid/beng-lod-server/wiki
 
