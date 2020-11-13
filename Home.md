@@ -1,7 +1,7 @@
 Welcome to the opendatalab wiki!
 ## Aim of Open data lab
-### Use case
-NOB is een mooie case
+### Use case 
+Netwerk Oorlogsbronnen (NOB) is een mooie case
 Dat is een thematische aggregator (over de tweede wereldoorlog) waarvan de data manager graag onze relevante records wil harvesten voor hun portal.
 Hoe ze doorgaans werken is het ophalen van een hele collectie, en vervolgens met hun eigen tools filteren op relevante onderwerpen, trefwoorden en data.
 Data als in datums/periods.
