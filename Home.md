@@ -61,7 +61,7 @@ https://github.com/beeldengeluid/beng-lod-server/wiki/Comparing-OAI-PMH-and-Back
 | Beschikbaarheid ondertitels | Nee | Ja | Mogen we ondertitels vrijgeven? Willen we dat? Hoe zit dat met rechten? |
 | Beschikbaarheid rechteninformatie | Ja bijvoorbeeld [dit programma](http://acc-app-bng-01.beeldengeluid.nl:8103/oai/?verb=GetRecord&MetadataPrefix=fe&identifier=oai:PROGRAM:2102003010265519131)| Ja| Bij testen zag ik sommige rechtenvelden met email en telefoonnummers erin, moeten checken dat deze er niet in zijn voordat we de data publiceren |
 | Veiligheid | Ja | Moet data zelf filteren | |
-| Snelheid | Resolven van de URI van een programma is snel genoeg voor browsen | Ophalen van een programma is snel genoeg voor browsen  | Laden van opgehaalde data naar een triplestore is traag voor allebei |
+| Snelheid | @willem hoe lang duurt ophalen van een set? Resolven van de URI van een programma is snel genoeg voor browsen | @johannes hoe lang duurt ophalen van een set? Ophalen van een programma via de storage api is snel genoeg voor browsen  | Laden van opgehaalde data naar een triplestore is traag voor allebei |
 | Onderhoudbaarheid | Voegt een extra data-bron toe aan de x-omgeving. Core code is in 1 project. Extra scripts nodig voor IDs ophalen voor laden, subsets laden en updates | Data-bron is al in gebruik in de x-omgeving. Core code is gedeeld over 2 projecten. Extra script nodig om subsets te laden | |
 | Dependencies | Afhankelijk van OAI-PMH | Afhankelijk van Storage API en backbone pusher | Hebben we zicht op hoe deze in de toekomst worden onderhouden/ontwikkeld? Welke capaciteit hebben ze? Hoe veel mogen we ze belasten? | 
 
