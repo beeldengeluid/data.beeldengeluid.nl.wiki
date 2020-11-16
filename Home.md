@@ -12,10 +12,12 @@ Dit had NOB graag al een jaar geleden willen hebben, maar het is niet te laat om
 
 NOB - Lizzy Jongma - kunnen we ook voor het toetsen van ons werk inzetten. 
 
-## Functies voor de data
+## Nodige functionaliteit
+* Resolven LD URIs (data voor een specifiek programma(onderdeel) opvragen)
+* Snel kunnen zoeken 
+* Publiceren knappe linked data
 * Downloaden van (een subset van) de data
-* Data voor een specifiek programma opvragen
-* Data doorzoeken
+* Updates krijgen van (een subset van) de data
 
 ## Beschikbare databronnen (kraantjes)
 * OAI-PMH
@@ -39,12 +41,25 @@ https://github.com/beeldengeluid/x-omgeving/wiki
 
 https://github.com/beeldengeluid/beng-lod-server/wiki/Comparing-OAI-PMH-and-Backbone-Importer-for-DAAN-RDF-pipeline
 
-## ES Pusher vs OAI-PMH
 
-## Lijst van functionaliteiten
+| Criterium | OAI-PMH | Backbone  | Opmerking|
+|:-------------: |:-------------:| :-------------:| :-------------:|
+| Resolven LD URIs | Ja | Ja, met vertaalstap tussen LD en storage API | |
+| Initial load | Yes, requires additional script to get IDs for retrieval (via OAI)| Yes ||
+| Retrieval of specific set of data (e.g. the Polygoon collection)| Yes, requires additional script to get IDs for retrieval |  Yes, requires additional script to get IDs for retrieval | Can retrieve IDs from the OAI if want a date range, for other subsets of the data would need to query an ES index or a triple store|
+| Incremental updates |  Yes, requires additional script to get IDs for retrieval (via OAI)| Yes |  | 
+| Upload to triple store | Yes | Yes | Both produce triples, methods for uploading these triples are then the same for either option (either updating the triple store directly or saving resources to turtle files that are then uploaded)|
+| Reconciliation of GTAA concepts | Yes | Yes | reconciliation is done as an integral part of the conversion to RDF, and is common to both methods |
+| Availability of core fields (see above) | All except link to online | All except link to online | Not sure if this field exists in DAAN | 
+| Availability of subtitles | No | Yes | Questionable whether we are interested in subtitles in linked data |
+| Availability of rights information | Yes e.g. [this program](http://acc-app-bng-01.beeldengeluid.nl:8103/oai/?verb=GetRecord&MetadataPrefix=fe&identifier=oai:PROGRAM:2102003010265519131)| Yes | I wonder if some or all fields may be removed when the OAI-PMH goes into production, as there are e.g. email addresses and telephone numbers in the rights note. I also wonder if we should even show such fields in the Media Suite |
+| Veiligheid | Yes | Yes, but data would have to be filtered | |
+| Performance | Ad-hoc access is fast enough for easy browsing | Ad-hoc access is fast enough for easy browsing. Processing of backbone messages takes about a second per message (calculated from time for a number of items divided by the number of items processed).  | Loading to triple store is slow, but this is common to both |
+| Fit with x-omgeving | Stand-alone | beng-lod-server is stand-alone. Could combine backbone import with backbone import for Elastic Search - but is this desirable? | |
+| Ease of maintaining | Adds an additional data source to the x-omgeving. Core code is a single project. Requires additional scripts for retrieving subsets, initial loading and updates | Uses a data source that is already in use in the x-omgeving. Core code is split over two projects. Requires an additional script for retrieving subsets | |
+| Dependencies | Dependent on OAI-PMH | Dependent on Storage API and backbone pusher | Do we have any idea of how well these are going to be supported/maintained over coming years? What sort of capacity do they have? Are there any restrictions on the load we are allowed to place on them? | 
 
-* Resolven LD URIs
-* Snel kunnen zoeken 
-* Publiceren knappe linked data
+
+
 
 [landschap](https://docs.google.com/drawings/d/11WJ3DIM_plGC6oJPMdT7oGdmgD5GvKapKaGSm8vjrYc/edit)
