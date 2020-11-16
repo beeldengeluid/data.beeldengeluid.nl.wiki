@@ -17,7 +17,7 @@ NOB - Lizzy Jongma - kunnen we ook voor het toetsen van ons werk inzetten.
 * Snel kunnen zoeken 
 * Publiceren knappe linked data
 * Downloaden van (een subset van) de data
-* Updates krijgen van (een subset van) de data
+* Updates krijgen van (een subset van) de data (waarom?)
 
 ## Beschikbare databronnen (kraantjes)
 * OAI-PMH
