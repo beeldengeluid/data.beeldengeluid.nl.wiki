@@ -24,6 +24,7 @@ NOB - Lizzy Jongma - kunnen we ook voor het toetsen van ons werk inzetten.
 * DAAN pusher
 * DAAN storage API
 
+Een overzicht staat in dit plaatje van het [landschap](https://docs.google.com/drawings/d/11WJ3DIM_plGC6oJPMdT7oGdmgD5GvKapKaGSm8vjrYc/edit)
 We hebben de keuze om bronnen rechtstreeks te gebruiken, en/of onze eigen triplestore en/of ES cluster te vullen met de data, afhankelijk van wat we nodig hebben. Waarschijnlijk gaan we voor functies zoals zoeken echt onze eigen datastore moeten hebben, maar het is goed om in gedachten te houden dat sommige dingen alsnog rechtstreeks kunnen (bijv. opvragen van een individuele programma).
 
 Voor alle databronnen hebben we al code gemaakt die de data kan ophalen uit die bron, in 2 smaken, RDF wegschrijven (voor latere opladen in een triplestore) of ES cluster updaten. De ES versies schrijven alleen data weg, de linked data versies kunnen het ook serven.
@@ -67,4 +68,3 @@ https://github.com/beeldengeluid/beng-lod-server/wiki/Comparing-OAI-PMH-and-Back
 
 
 
-[landschap](https://docs.google.com/drawings/d/11WJ3DIM_plGC6oJPMdT7oGdmgD5GvKapKaGSm8vjrYc/edit)
