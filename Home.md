@@ -46,22 +46,20 @@ https://github.com/beeldengeluid/beng-lod-server/wiki/Comparing-OAI-PMH-and-Back
 |:-------------: |:-------------:| :-------------:| :-------------:|
 | Resolven LD URIs | Ja | Ja, met vertaalstap tussen LD en storage API | |
 | Stabiele URI's |  |  | |
-| Up-to-date zijn |  |  | |
-| Zoeken |  |  | |
+| Up-to-date zijn |  |  | Allebei afhankelijk van update Flexstore, deze loopt altijd wat achter op DAAN zelf|
+| Zoeken | Nee | Ja via flexstore ES | Zoeken via flexstore ES beperkt omdat de index niet is geaggregeerd, voor bijv. op halen van alle programma's met een bepaale persoon in een scene description zou je een script moeten  maken die meerdere calls doet naar verschillende indices|
 | Data model |  |  | |
 | Alles (down)loaden | Ja, extra script nodig om IDs op te zoeken voor ophalen (via OAI)| Ja||
 | Subset (down)loaden (bijvoorbeeld alle Polygoon journaals)| Ja, extra script nodig om IDs op te zoeken voor ophalen (via OAI) |  Ja, extra script nodig om IDs op te zoeken voor ophalen (via flexstore ES index) | Kan IDs binnen een date range ophalen via OAI, voor andere data subsets moet een eigen datastore hebben om te queryen|
-| Incremental updates |  Yes, requires additional script to get IDs for retrieval (via OAI)| Yes |  | 
-| Upload to triple store | Yes | Yes | Both produce triples, methods for uploading these triples are then the same for either option (either updating the triple store directly or saving resources to turtle files that are then uploaded)|
-| Reconciliation of GTAA concepts | Yes | Yes | reconciliation is done as an integral part of the conversion to RDF, and is common to both methods |
-| Availability of core fields (see above) | All except link to online | All except link to online | Not sure if this field exists in DAAN | 
-| Availability of subtitles | No | Yes | Questionable whether we are interested in subtitles in linked data |
-| Availability of rights information | Yes e.g. [this program](http://acc-app-bng-01.beeldengeluid.nl:8103/oai/?verb=GetRecord&MetadataPrefix=fe&identifier=oai:PROGRAM:2102003010265519131)| Yes | I wonder if some or all fields may be removed when the OAI-PMH goes into production, as there are e.g. email addresses and telephone numbers in the rights note. I also wonder if we should even show such fields in the Media Suite |
-| Veiligheid | Yes | Yes, but data would have to be filtered | |
-| Snelheid | Ad-hoc access is fast enough for easy browsing | Ad-hoc access is fast enough for easy browsing. Processing of backbone messages takes about a second per message (calculated from time for a number of items divided by the number of items processed).  | Loading to triple store is slow, but this is common to both |
-| Fit with x-omgeving | Stand-alone | beng-lod-server is stand-alone. Could combine backbone import with backbone import for Elastic Search - but is this desirable? | |
-| Ease of maintaining | Adds an additional data source to the x-omgeving. Core code is a single project. Requires additional scripts for retrieving subsets, initial loading and updates | Uses a data source that is already in use in the x-omgeving. Core code is split over two projects. Requires an additional script for retrieving subsets | |
-| Dependencies | Dependent on OAI-PMH | Dependent on Storage API and backbone pusher | Do we have any idea of how well these are going to be supported/maintained over coming years? What sort of capacity do they have? Are there any restrictions on the load we are allowed to place on them? | 
+| Updates |  Ja, extra script nodig om IDs op te zoeken voor ophalen (via OAI)| Ja|  | 
+| Reconciliation van GTAA concepten | Ja voor LD versie | Ja voor LD versie | reconciliation is onderdeel van de conversie naar RDF in beide methodes |
+| Beschikbaarheid kern metadatavelden | Alles behalve link naar GPP | Alles behalve link naar GPP | Bestaat die veld in DAAN? | 
+| Beschikbaarheid ondertitels | Nee | Ja | Mogen we ondertitels vrijgeven? Hoe zit dat met rechten? |
+| Beschikbaarheid rechteninformatie | Ja bijvoorbeeld [dit programma](http://acc-app-bng-01.beeldengeluid.nl:8103/oai/?verb=GetRecord&MetadataPrefix=fe&identifier=oai:PROGRAM:2102003010265519131)| Ja| Bij testen zag ik sommige rechtenvelden met email en telefoonnummers erin, moeten checken dat deze er niet in zijn voordat we de data publiceren |
+| Veiligheid | Ja | Moet data zelf filteren | |
+| Snelheid | Resolven van de URI van een programma is snel genoeg voor browsen | Ophalen van een programma is snel genoeg voor browsen  | Laden van opgehaalde data naar een triplestore is traag voor allebei |
+| Onderhoudbaarheid | Voegt een extra data-bron toe aan de x-omgeving. Core code is in 1 project. Extra scripts nodig voor IDs ophalen voor laden, subsets laden en updates | Data-bron is al in gebruik in de x-omgeving. Core code is gedeeld over 2 projecten. Extra script nodig om subsets te laden | |
+| Dependencies | Afhankelijk van OAI-PMH | Afhankelijk van Storage API en backbone pusher | Hebben we zicht op hoe deze in de toekomst worden onderhouden/ontwikkeld? Welke capaciteit hebben ze? Hoe veel mogen we ze belasten? | 
 
 
 
