@@ -57,7 +57,7 @@ https://github.com/beeldengeluid/beng-lod-server/wiki/Comparing-OAI-PMH-and-Back
 | Subset (down)loaden (bijvoorbeeld alle Polygoon journaals)| Ja, extra script nodig om IDs op te zoeken voor ophalen (via OAI of een eigen datastore) |  Ja, extra script nodig om IDs op te zoeken voor ophalen (via flexstore ES index) | Kan IDs binnen een date range ophalen via OAI, voor andere data subsets moet een eigen datastore hebben om te queryen|
 | Updates |  Ja, extra script nodig om IDs op te zoeken voor ophalen (via OAI)| Ja|  | 
 | Reconciliation van GTAA concepten | Ja voor LD versie | Ja voor LD versie | reconciliation is onderdeel van de conversie naar RDF in beide methodes |
-| Beschikbaarheid kern metadatavelden | Alles behalve link naar GPP | Alles behalve link naar GPP | Bestaat die veld in DAAN? | 
+| Beschikbaarheid kern metadatavelden | Alles behalve link naar GPP | Alles behalve link naar GPP | Bestaat die veld in DAAN? (Joh: is dat niet het showbrowse veld en/of pid veld)| 
 | Beschikbaarheid ondertitels | Nee | Ja | Mogen we ondertitels vrijgeven? Willen we dat? Hoe zit dat met rechten? |
 | Beschikbaarheid rechteninformatie | Ja bijvoorbeeld [dit programma](http://acc-app-bng-01.beeldengeluid.nl:8103/oai/?verb=GetRecord&MetadataPrefix=fe&identifier=oai:PROGRAM:2102003010265519131)| Ja| Bij testen zag ik sommige rechtenvelden met email en telefoonnummers erin, moeten checken dat deze er niet in zijn voordat we de data publiceren |
 | Veiligheid | Ja | Moet data zelf filteren | |
