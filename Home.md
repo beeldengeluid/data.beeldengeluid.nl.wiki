@@ -12,8 +12,18 @@ Dit had NOB graag al een jaar geleden willen hebben, maar het is niet te laat om
 
 NOB - Lizzy Jongma - kunnen we ook voor het toetsen van ons werk inzetten. 
 
-## Criteria voor het maken van de juiste keuze
+## Functies voor de data
+* Downloaden van (een subset van) de data
+* Data voor een specifiek programma opvragen
+* Data doorzoeken
 
+## Beschikbare databronnen (kraantjes)
+* OAI-PMH
+* DAAN pusher
+* DAAN storage API
+## Keuze van een juiste databron
+
+Criteria
 * up-to-daet zijn
 * snelheid
 * veiligheid? (wat wel wat niet)
