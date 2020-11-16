@@ -25,6 +25,9 @@ NOB - Lizzy Jongma - kunnen we ook voor het toetsen van ons werk inzetten.
 * DAAN storage API
 
 We hebben de keuze om bronnen rechtstreeks te gebruiken, en/of onze eigen triplestore en/of ES cluster te vullen met de data, afhankelijk van wat we nodig hebben. Waarschijnlijk gaan we voor functies zoals zoeken echt onze eigen datastore moeten hebben, maar het is goed om in gedachten te houden dat sommige dingen alsnog rechtstreeks kunnen (bijv. opvragen van een individuele programma).
+
+Voor alle databronnen hebben we al code gemaakt die de data kan ophalen uit die bron, in 2 smaken, RDF wegschrijven (voor latere opladen in een triplestore) of ES cluster updaten
+
 ## Keuze van een juiste databron
 
 Criteria
@@ -50,11 +53,11 @@ https://github.com/beeldengeluid/beng-lod-server/wiki/Comparing-OAI-PMH-and-Back
 | Zoeken | Nee | Ja via flexstore ES | Zoeken via flexstore ES beperkt omdat de index niet is geaggregeerd, voor bijv. op halen van alle programma's met een bepaale persoon in een scene description zou je een script moeten  maken die meerdere calls doet naar verschillende indices|
 | Data model |  |  | |
 | Alles (down)loaden | Ja, extra script nodig om IDs op te zoeken voor ophalen (via OAI)| Ja||
-| Subset (down)loaden (bijvoorbeeld alle Polygoon journaals)| Ja, extra script nodig om IDs op te zoeken voor ophalen (via OAI) |  Ja, extra script nodig om IDs op te zoeken voor ophalen (via flexstore ES index) | Kan IDs binnen een date range ophalen via OAI, voor andere data subsets moet een eigen datastore hebben om te queryen|
+| Subset (down)loaden (bijvoorbeeld alle Polygoon journaals)| Ja, extra script nodig om IDs op te zoeken voor ophalen (via OAI of een eigen datastore) |  Ja, extra script nodig om IDs op te zoeken voor ophalen (via flexstore ES index) | Kan IDs binnen een date range ophalen via OAI, voor andere data subsets moet een eigen datastore hebben om te queryen|
 | Updates |  Ja, extra script nodig om IDs op te zoeken voor ophalen (via OAI)| Ja|  | 
 | Reconciliation van GTAA concepten | Ja voor LD versie | Ja voor LD versie | reconciliation is onderdeel van de conversie naar RDF in beide methodes |
 | Beschikbaarheid kern metadatavelden | Alles behalve link naar GPP | Alles behalve link naar GPP | Bestaat die veld in DAAN? | 
-| Beschikbaarheid ondertitels | Nee | Ja | Mogen we ondertitels vrijgeven? Hoe zit dat met rechten? |
+| Beschikbaarheid ondertitels | Nee | Ja | Mogen we ondertitels vrijgeven? Willen we dat? Hoe zit dat met rechten? |
 | Beschikbaarheid rechteninformatie | Ja bijvoorbeeld [dit programma](http://acc-app-bng-01.beeldengeluid.nl:8103/oai/?verb=GetRecord&MetadataPrefix=fe&identifier=oai:PROGRAM:2102003010265519131)| Ja| Bij testen zag ik sommige rechtenvelden met email en telefoonnummers erin, moeten checken dat deze er niet in zijn voordat we de data publiceren |
 | Veiligheid | Ja | Moet data zelf filteren | |
 | Snelheid | Resolven van de URI van een programma is snel genoeg voor browsen | Ophalen van een programma is snel genoeg voor browsen  | Laden van opgehaalde data naar een triplestore is traag voor allebei |
