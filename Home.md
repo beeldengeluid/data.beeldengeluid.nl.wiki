@@ -21,10 +21,12 @@ NOB - Lizzy Jongma - kunnen we ook voor het toetsen van ons werk inzetten.
 * OAI-PMH
 * DAAN pusher
 * DAAN storage API
+
+We hebben de keuze om bronnen rechtstreeks te gebruiken, en/of onze eigen triplestore en/of ES cluster te vullen met de data, afhankelijk van wat we nodig hebben. Waarschijnlijk gaan we voor functies zoals zoeken echt onze eigen datastore moeten hebben, maar het is goed om in gedachten te houden dat sommige dingen alsnog rechtstreeks kunnen (bijv. opvragen van een individuele programma).
 ## Keuze van een juiste databron
 
 Criteria
-* up-to-daet zijn
+* up-to-date zijn
 * snelheid
 * veiligheid? (wat wel wat niet)
 * zoeken
