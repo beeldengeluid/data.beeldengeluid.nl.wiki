@@ -48,9 +48,9 @@ https://github.com/beeldengeluid/beng-lod-server/wiki/Comparing-OAI-PMH-and-Back
 
 | Criterium | OAI-PMH | Backbone  | Opmerking|
 |:-------------: |:-------------:| :-------------:| :-------------:|
-| Resolven LD URIs | Ja | Ja, met vertaalstap tussen LD en storage API | |
+| Resolven LD URIs | Ja | Ja, moet vertaalstap tussen LD en storage API en code om te serven nog bouwen| |
 | Stabiele URI's |  |  | |
-| Up-to-date zijn | Bij laden van de data komt er een vertraging door het ophalen | Bij laden van de komt er een vertraging door onze pusher | Allebei afhankelijk van update Flexstore, deze loopt altijd wat achter op DAAN zelf|
+| Up-to-date zijn | Bij laden van de data komt er een vertraging door het ophalen | Bij laden van de data komt er een vertraging door onze pusher | Allebei afhankelijk van update Flexstore, deze loopt altijd wat achter op DAAN zelf|
 | Zoeken | Alleen als we een eigen datastore vullen | Ja via flexstore ES of een eigen datastore | Zoeken via flexstore ES beperkt omdat de index niet is geaggregeerd, voor bijv. op halen van alle programma's met een bepaale persoon in een scene description zou je een script moeten  maken die meerdere calls doet naar verschillende indices|
 | Data model |  |  | |
 | Alles (down)loaden | Ja, extra script nodig om IDs op te zoeken voor ophalen (via OAI)| Ja||
