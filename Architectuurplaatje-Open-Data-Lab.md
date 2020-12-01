@@ -1,1 +1,1 @@
-Architectuurplaatje Open Data Lab
+![high level overview of the Open Data Lab architecture](Images/opendatalab_20201201.png)Architectuurplaatje Open Data Lab
