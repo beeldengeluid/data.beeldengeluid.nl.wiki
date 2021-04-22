@@ -1,3 +1,3 @@
 # High level architecture
 
-[[images/ODL-overview-20201201.png]]
+[[images/Overview_ODL_v02_202104.png]]
