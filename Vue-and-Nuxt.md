@@ -1,5 +1,5 @@
 ### Vue
-The website is developed in a frontend framework called **Vue**. At the core, you can use it to define Components: reusable building blocks. They consist of both a template (specifying the html structure) and JS-code (specifying the behavior of the compontent), and optional component-specific styling (CSS). 
+The website is developed in a frontend framework called **Vue**. At the core, you can use it to define Components: reusable building blocks. They consist of both a template (specifying the html structure) and script (JS-code specifying the behavior of the component), and optional component-specific styling (CSS). 
 
 ### Nuxt
 The site is rendered by **Nuxt**: "a server-side rendering framework which abstracts away most of the complex configuration involved in managing asynchronous data, middleware, and routing. It also helps structure Vue.js applications using industry-standard architecture for building simple or enterprise Vue.js applications." 
